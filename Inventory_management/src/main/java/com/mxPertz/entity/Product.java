@@ -22,4 +22,11 @@ public class Product {
     @Column(name ="quantities")
     private double quantities;
 
+    @Column(name ="Description")
+    private String description;
+
+    @Column(name ="Price")
+    private double price;
+
+
 }
